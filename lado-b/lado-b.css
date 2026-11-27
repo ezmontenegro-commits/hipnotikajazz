@@ -79,6 +79,7 @@ h1,h2,p,dl,dd,figure,blockquote{margin:0}
 .ph .credit{white-space:nowrap}
 .ph.cover{max-width:340px;margin:8px auto 40px;padding:0 24px}
 .ph.wide{max-width:1040px;margin:8px auto 48px;padding:0 24px}
+.ph.mid{max-width:820px;margin:8px auto 48px;padding:0 24px}
 .text{max-width:680px;margin:0 auto;padding:0 24px;font-family:var(--read);font-size:19px;line-height:1.75;color:var(--text)}
 .text p{margin-bottom:1.1em}
 .text .q{font-family:var(--sans);font-weight:700;font-size:18px;line-height:1.55;color:var(--olive);margin-top:1.8em}

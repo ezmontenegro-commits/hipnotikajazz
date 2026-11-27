@@ -267,6 +267,21 @@ html[lang="en"] [data-l="es"]{display:none !important}
 .press-card .read{margin-top:auto;display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:var(--gold)}
 .press-card .read:hover{color:var(--text-on-dark)}
 
+/* Lado B */
+.ladob{background:var(--paper);color:var(--text-on-light)}
+.ladob .wrap{display:flex;flex-direction:column;gap:48px;padding-top:104px;padding-bottom:104px}
+.ladob .eyebrow{color:var(--olive)}
+.ladob .lede{max-width:52ch;font-size:19px;color:var(--body-on-light)}
+.ladob-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ladob-card{display:flex;flex-direction:column;gap:12px;padding:28px;border-radius:var(--radius);border:1px solid var(--line-light);background:#FBF8F2;color:var(--text-on-light);text-decoration:none}
+.ladob-card:hover{border-color:var(--olive);color:var(--text-on-light)}
+.ladob-card .m{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--olive)}
+.ladob-card h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15}
+.ladob-card p{font-size:16px;color:var(--body-on-light)}
+.ladob-card .src{margin-top:auto;font-size:14px;color:var(--muted-on-light)}
+.ladob-all{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--sand);text-decoration:none;font-weight:700}
+.ladob-all:hover{background:#000;color:#fff}
+
 /* Cierre */
 .site-footer{background:var(--ink);color:var(--text-on-dark-2)}
 .site-footer .wrap{display:flex;flex-direction:column;gap:64px;padding-top:96px;padding-bottom:48px}
@@ -309,6 +324,8 @@ html[lang="en"] [data-l="es"]{display:none !important}
   .press-grid{grid-template-columns:minmax(0,1fr)}
   .press-card{padding:28px}
   .press-card blockquote{font-size:24px}
+  .ladob .wrap{padding-top:72px;padding-bottom:72px;gap:36px}
+  .ladob-grid{grid-template-columns:minmax(0,1fr)}
   .site-footer .wrap{padding-top:64px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -329,6 +346,7 @@ html[lang="en"] [data-l="es"]{display:none !important}
       <a class="sec-link" href="#programacion"><span data-l="es">Programación</span><span data-l="en">Schedule</span></a>
       <a class="sec-link" href="#noticias"><span data-l="es">Noticias</span><span data-l="en">News</span></a>
       <a class="sec-link" href="#prensa"><span data-l="es">Prensa</span><span data-l="en">Press</span></a>
+      <a class="sec-link" href="lado-b/"><span data-l="es">Lado B</span><span data-l="en">Side B</span></a>
       <div class="lang" role="group" aria-label="Idioma / Language">
         <button type="button" data-set-lang="es" aria-pressed="true">ES</button><span aria-hidden="true">/</span><button type="button" data-set-lang="en" aria-pressed="false">EN</button>
       </div>
@@ -631,6 +649,40 @@ html[lang="en"] [data-l="es"]{display:none !important}
         <a class="read" href="https://libreenelsur.mx/hipnotika-jazz-relato-ana-cecilia-terrazas-dar-la-vuelta/" target="_blank" rel="noopener"><span data-l="es">Leer en Libre en el Sur →</span><span data-l="en">Read in Libre en el Sur →</span></a>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="ladob" id="lado-b" aria-labelledby="ladob-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow"><span data-l="es">Lado B · Archivo de textos</span><span data-l="en">Side B · Writing archive</span></p>
+        <h2 class="section-title" id="ladob-title"><span data-l="es">La otra cara del disco</span><span data-l="en">The flip side of the record</span></h2>
+      </div>
+    </div>
+    <p class="lede" data-l="es">Entrevistas, crónicas y opiniones publicadas en revistas y periódicos que ya no circulan, reunidas aquí con su fecha, su medio y sus créditos originales.</p>
+    <p class="lede" data-l="en">Interviews, chronicles and opinion pieces first published in magazines and newspapers that are no longer in print, kept here with their original date, outlet and credits. In Spanish.</p>
+    <div class="ladob-grid">
+      <a class="ladob-card" href="lado-b/tower-of-power-en-la-torre.html">
+        <span class="m"><span data-l="es">Entrevista</span><span data-l="en">Interview</span></span>
+        <h3 lang="es">¡En la torre! Tower of Power</h3>
+        <p lang="es">Conversación con Emilio Castillo, fundador y líder de la banda de Oakland.</p>
+        <span class="src"><em>music:life</em> · <span data-l="es">noviembre de 2007</span><span data-l="en">November 2007</span></span>
+      </a>
+      <a class="ladob-card" href="lado-b/1427-metros-sobre-el-nivel-del-mar.html">
+        <span class="m"><span data-l="es">Crónica</span><span data-l="en">Chronicle</span></span>
+        <h3 lang="es">1427 metros sobre el nivel del mar</h3>
+        <p lang="es">El JazzFest de Xalapa y una defensa del jazz que se hace y se enseña en México.</p>
+        <span class="src"><em>music:life</em> · <span data-l="es">noviembre de 2007</span><span data-l="en">November 2007</span></span>
+      </a>
+      <a class="ladob-card" href="lado-b/hector-infanzon-el-pianista-de-la-ciudad.html">
+        <span class="m"><span data-l="es">Entrevista</span><span data-l="en">Interview</span></span>
+        <h3 lang="es">Héctor Infanzón, el pianista de la ciudad</h3>
+        <p lang="es">En vísperas de <em>Citadino</em>, entre jugo de naranja y café, en Bucareli.</p>
+        <span class="src"><em>music:life</em> · <span data-l="es">octubre de 2007</span><span data-l="en">October 2007</span></span>
+      </a>
+    </div>
+    <a class="ladob-all" href="lado-b/"><span data-l="es">Ver todo el archivo →</span><span data-l="en">Browse the archive →</span></a>
   </div>
 </section>
 
